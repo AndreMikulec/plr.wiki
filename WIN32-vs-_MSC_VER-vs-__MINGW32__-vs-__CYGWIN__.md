@@ -60,6 +60,40 @@ Official Microsoft Macro:
 The standard Microsoft Predefined Macros use an underscore and are named _WIN64
 ```
 
+Does Microsoft Visual C++ 32 bit systems define WIN32, WIN64, UCRT, UCRT64, _WIN32, _WIN64, _UCRT, _UCRT64 ?
+```
+_WIN32 (and potentially WIN32, depending on your build settings) 
+
+_WIN32 Yes 
+Predefined by the compiler. 
+It is defined as 1 for all 32-bit and 64-bit Windows compilation targets.
+
+WIN32 ConditionallyDefined by the SDK / Build Environment. 
+It is usually injected into your project's preprocessor settings automatically 
+by the Visual Studio template wizards, 
+  but it is not built directly into the compiler executable.
+
+_WIN64 -  compiler when targeting a 64-bit system (x64, ARM64).
+WIN64  -  It is used conventionally for 64-bit project templates.
+
+Does Microsoft Visual C++ 64 bit systems define WIN32, WIN64, UCRT, UCRT64, _WIN32, _WIN64, _UCRT, _UCRT64 ?
+_UCRT - Not defined by MSVC or the Universal CRT headers.
+_UCRT64 - Not used by MSVC.
+UCRT64 - Used specifically by the MSYS2 environment subsystem, not MSVC.
+
+_WIN32 Yes 
+Built-in compiler macro. 
+Defined as 1 for both 32-bit and 64-bit Windows targets for backwards compatibility.
+
+_WIN64 Yes 
+Built-in compiler macro. Defined as 1 strictly for 64-bit compilation targets (x64, ARM64).
+
+WIN32 Yes (Usually)
+Not built into the compiler, 
+but added to the command line (/DWIN32) by default Visual Studio project templates and Windows SDK headers.
+```
+
+
 Identifying macOS 
 Specifically
 Because __APPLE__ is also defined for iOS and other Apple operating systems, 
