@@ -37,11 +37,13 @@ If your .o files are in subdirectories, you can use:
 
 THIS_ONE
 find . -name '*.o' -print0 | xargs -0 ar rcs libfoo.a
-*** THIS_ONE ***
-export PG_PATH=
+
 find  postgres/build/src -name '*.o' -print0 | xargs -0 ar rcs ${PG_PATH}/lib/postgres.a
 
 To see what's inside:
 
 ar t libfoo.a
+```
+```
+find  postgres/build/src/backend/postgres_lib.a.p -name '*.o' -print0 | xargs -0 ar rcs ${PG_HOME}/lib/libpostgres.a
 ```
