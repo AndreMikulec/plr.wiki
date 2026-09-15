@@ -34,7 +34,7 @@ PG_BINDIR PG_PKGINCLUDEDIR
 ```
 
 
-### SEE KEPT at "msi_amd_1_C_msys64_home_AnonymousUser_.bash_profile"
+SEE KEPT at "msi_amd_1_C_msys64_home_AnonymousUser_.bash_profile"
 ```
 
 ############################
