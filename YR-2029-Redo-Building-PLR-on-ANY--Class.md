@@ -33,6 +33,16 @@ $ echo PG_{BINDIR,PKGINCLUDEDIR}
 PG_BINDIR PG_PKGINCLUDEDIR
 ```
 
+For one code-base "Windows and Nix" and not two (or three),
+convert Matrix Variables Powershell to Bash. (mini-Powershell is not available on MacOS)
+[ ] DONE
+
+ 
+
+Make these words consistent everywhere.
+compilerClass is `MINGW` not MSYS2  (MSYS2 is Cygwin or __CYGWIN__)
+
+
 SEE KEPT at "msi_amd_1_C_msys64_home_AnonymousUser_.bash_profile"
 ```
 ############################
