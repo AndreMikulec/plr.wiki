@@ -155,7 +155,26 @@ Generation: It is created when the program is executed,
   provided the object files were compiled with the -fprofile-arcs option.
 ```
 
-
+ls -alrt -R "${PG_SOURCE}"
+The "build" location ...
+```
+  runner@runnervmgx7h7:/usr/local/pgsql/contribplr$ ls -alrt /usr/local/pgsql/contrib/plr
+  total 10536
+  drwxrwxrwx 3 root   root       4096 Aug 31 22:57 ..
+  -rw-r--r-- 1 runner runner       92 Aug 31 22:57 .gitignore
+  -rw-r--r-- 1 runner runner      108 Aug 31 22:57 .hgignore
+  -rw-r--r-- 1 runner runner     5626 Aug 31 22:57 build.ninja
+  -rw-r--r-- 1 runner runner     2795 Aug 31 22:57 compile_commands.json
+  drwxr-xr-x 2 runner runner     4096 Aug 31 22:57 meson-private
+  drwxr-xr-x 2 runner runner     4096 Aug 31 22:57 meson-info
+  drwxr-xr-x 2 runner runner     4096 Aug 31 22:57 plr.so.p  (DIRECTORY HERE of .gcno and .gcda files)
+  -rw-r--r-- 1 runner runner    24708 Aug 31 22:57 .ninja_deps
+  -rwxr-xr-x 1 runner runner 10708360 Aug 31 22:57 plr.so
+  -rw-r--r-- 1 runner runner      409 Aug 31 22:57 .ninja_log
+  drwxr-xr-x 6 runner runner     4096 Aug 31 22:57 .
+  drwxr-xr-x 2 runner runner     4096 Aug 31 23:37 meson-logs
+  runner@runnervmgx7h7:/usr/local/pgsql/contribplr$
+```
 
 Ubuntu build "PG and PLR" from source.  
 Location of .gcno and .gcda files ...
