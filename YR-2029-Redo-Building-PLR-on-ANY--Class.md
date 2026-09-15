@@ -33,10 +33,8 @@ $ echo PG_{BINDIR,PKGINCLUDEDIR}
 PG_BINDIR PG_PKGINCLUDEDIR
 ```
 
-
 SEE KEPT at "msi_amd_1_C_msys64_home_AnonymousUser_.bash_profile"
 ```
-
 ############################
 # BEGINNING OF .bash_profile
 
