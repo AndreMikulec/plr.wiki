@@ -1,3 +1,10 @@
+
+For one code-base "Windows and Nix" and not two (or three),
+convert Matrix Variables Powershell to Bash. (mini-Powershell is not available on MacOS)
+(If CONVERTING vs STARTING from NEW)
+[ ] DONE
+
+
 meson_options.txt Only input to meson.build
 ```
 (exact abolute path-file)
@@ -5,10 +12,157 @@ PG_CONFIG_EXE
 R_RSCRIPT_EXE
 ```
 
+Variables on Top
+```
+More context the variables
+More variables with context
+```
+
+Variables with Three(3) to four(4) words; much context.
+```
+DetectedOSVersion    "17"    "18"   "notset" "failed"
+didOSDetectVersion   "false" "true" "notset" "failed"
+VersionProvidedByUser
+VersionRequestedByUser
+didUserProvideVersion
+Rversion: repo
+(conditional variables.  This works well).
+RversionRepoVersion: 18
+```
+
+Prefer POSIX shell over bash shell
+```
+(Prefer EXISTENCE, simplicity and safety.)`
+Bash Supported now,everywhere, ... in the future?
+powershell for linux risc-v ?
+```
+
+Gemini AI ...
+```
+powershell for linux risc-v
+---------------------------
+
+Running PowerShell natively on a Linux RISC-V (riscv64) system is not officially supported yet, 
+because PowerShell depends on the Microsoft .NET runtime, 
+which is still missing 
+  official, production-ready linux-riscv64 tier-1 builds 
+  and 
+  precompiled distribution packages.
+  
+Is is going to be supported, if they say "yes", then "when" and "how much"?
+```
+
+```
+Prefere "tried and kept" over "untried(too new and or volitile) and abandoned(not adapting)".
+bash shell v windows powershell (pros and cons of each)
+v windows command prompt
+```
+
+When something does not work, then get a bigger hammer. 
+```
+What can execute an executable? powershell?
+```
+What can run a process in the background
+```
+bash
+```
+
+What can display output to the screen?
+What can display output to the screen when running something not in the OS native shell?
+See my other `small shell programs` on this topic.
+```
+  . initialize.sh # uname extractions
+  . GITHUB_WORKSPACE_POSIX_path_garantee.sh
+  echo "GITHUB_WORKSPACE_POSIX: ${GITHUB_WORKSPACE_POSIX}"
+
+  . PG_HOME_POSIX_path_path_garantee.sh
+  echo "PG_HOME_POSIX: ${PG_HOME_POSIX}"
+
+  . R_HOME_POSIX_pathgarantee.sh
+  echo "R_HOME_POSIX: ${R_HOME_POSIX}"
+```
+```
+env:
+  PGUSER=postgres
+  PGDATABASE=postgres
+
+CARRIED_POSIX_PATH
+CARRIED_POSIX_PG_HOME
+CARRIED_POSIX_PG_SOURCE
+CARRIED_POSIX_R_HOME
+CARRIED_POSIX_GITHUB_WORKSPACE
+
+entry on widowss
+POSIX_PG_PATH
+
+STEP_GITHUB_WORKSPACE
+```
+
+Setting Environment variables (maybe I will stick with `notset/false/true`)?
+
+YES
+```
+AnonymousUser@ANONYMOUSU ~
+$ export IS_WINDOWS=1
+
+AnonymousUser@ANONYMOUSU ~
+$ if [ "${IS_WINDOWS}" !=  "" ]; then echo FOUND; fi
+FOUND
+
+AnonymousUser@ANONYMOUSU ~
+$ unset IS_WINDOWS
+
+AnonymousUser@ANONYMOUSU ~
+$ if [ "${IS_WINDOWS}" !=  "" ]; then echo FOUND; fi
+
+AnonymousUser@ANONYMOUSU ~
+```
+
+
+MAYBE - method
+```
+AnonymousUser@ANONYMOUSU ~
+$ export IS_WINDOWS=1
+
+AnonymousUser@ANONYMOUSU ~
+$ if [ "${IS_WINDOWS}" -eq 1 ]; then echo FOUND; fi
+FOUND
+
+AnonymousUser@ANONYMOUSU ~
+$ if [ "${IS_WINDOWS}" -eq 0 ]; then echo FOUND; fi
+
+AnonymousUser@ANONYMOUSU ~
+$ if [ ${IS_WINDOWS} -eq 1 ]; then echo FOUND; fi
+FOUND
+
+AnonymousUser@ANONYMOUSU ~
+$ if [ ${IS_WINDOWS} -eq 0 ]; then echo FOUND; fi
+```
+
+
+NO - method
+```
+AnonymousUser@ANONYMOUSU ~
+$ if [ ${IS_WINDOWS} ]; then echo FOUND; fi
+FOUND
+
+AnonymousUser@ANONYMOUSU ~
+$ export IS_WINDOWS=0
+
+AnonymousUser@ANONYMOUSU ~
+$ if [ ${IS_WINDOWS} ]; then echo FOUND; fi
+FOUND (wrong answer)
+```
+
+
+Other SMALL Helper Programs
 Custom meson.build installer/zipper/archiver/releaser
 1. See PG/meson.build
 2. See Python `bindist` installer in https://github.com/orafce/orafce/blob/aec025fafa7862c08722239e614b9bbd959a45c9/meson.build
 (okbob - Pavel Stehule - PostgreSQL developer )
+
+Make these words consistent everywhere.
+compilerClass is `MINGW` not MSYS2  (MSYS2 is Cygwin or `__CYGWIN__`)
 
 bash brace expansion
 ```
@@ -25,7 +179,6 @@ other known values are
 "bin", "doc", "etc", "include", "modules" and "share" 
 giving the paths to the corresponding parts of an R installation
 ```
-
 PG brace expansion
 pg_config --`variable name`
 ```
@@ -33,14 +186,6 @@ $ echo PG_{BINDIR,PKGINCLUDEDIR}
 PG_BINDIR PG_PKGINCLUDEDIR
 ```
 
-For one code-base "Windows and Nix" and not two (or three),
-convert Matrix Variables Powershell to Bash. (mini-Powershell is not available on MacOS)
-[ ] DONE
-
- 
-
-Make these words consistent everywhere.
-compilerClass is `MINGW` not MSYS2  (MSYS2 is Cygwin or `__CYGWIN__`)
 
 
 SEE KEPT at "msi_amd_1_C_msys64_home_AnonymousUser_.bash_profile"
