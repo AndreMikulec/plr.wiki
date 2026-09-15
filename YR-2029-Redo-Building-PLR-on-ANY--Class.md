@@ -40,7 +40,7 @@ convert Matrix Variables Powershell to Bash. (mini-Powershell is not available o
  
 
 Make these words consistent everywhere.
-compilerClass is `MINGW` not MSYS2  (MSYS2 is Cygwin or __CYGWIN__)
+compilerClass is `MINGW` not MSYS2  (MSYS2 is Cygwin or `__CYGWIN__`)
 
 
 SEE KEPT at "msi_amd_1_C_msys64_home_AnonymousUser_.bash_profile"
