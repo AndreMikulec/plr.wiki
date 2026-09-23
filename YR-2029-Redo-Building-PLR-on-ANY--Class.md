@@ -18,6 +18,21 @@ More context the variables
 More variables with context
 ```
 
+Steps - refactorable/combinable
+InDirect(Logic) - e.g. smart[er] defaults
+```
+Matrix Vars - __Direct
+Matrix Vars - InDirect(Logic)
+
+Matrix Vars - Windows OS __Direct
+Matrix Vars - Windows OS InDirect(Logic)
+
+Matrix Vars - Linux OS - Ubuntu - __Direct
+Matrix Vars - Linux OS - Ubuntu - x86x64 and ARM Archs - __Direct
+Matrix Vars - Linux OS - Ubuntu - RISC5 - __Direct
+Matrix Vars - Linux OS - Ubuntu - InDirect(Logic)
+```
+
 Variables with Three(3) to four(4) words; much context.
 ```
 DetectedOSVersion    "17"    "18"   "notset" "failed"
