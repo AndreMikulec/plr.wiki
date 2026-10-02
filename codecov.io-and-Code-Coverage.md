@@ -1,3 +1,9 @@
+TRYING - seems "-t" means a file
+Reads OS env variable $CODECOV_TOKEN
+```
+export CODECOV_TOKEN=${{ secrets.CODECOV_TOKEN }}
+bash <(curl -s https://codecov.io/bash)
+```
 
 
 ```
