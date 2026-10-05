@@ -4,6 +4,9 @@
 Paths and Symlinks:
 https://github.com/AndreMikulec/plr/wiki/More-YR-2029--%E2%80%90-Paths-and-Symlinks
 
+WIN32 vs _MSC_VER vs __MINGW32__ vs __CYGWIN__:
+https://github.com/AndreMikulec/plr/wiki/WIN32-vs-_MSC_VER-vs-__MINGW32__-vs-__CYGWIN__
+
 Cygwin Manual Setup: 
 https://github.com/AndreMikulec/plr/wiki/Cygwin-Manual-Setup
 
