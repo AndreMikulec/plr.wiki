@@ -7,6 +7,9 @@ https://github.com/AndreMikulec/plr/wiki/Cygwin-Manual-Setup
 Mingw Manual Setup:
 https://github.com/AndreMikulec/plr/wiki/Mingw-Manual-Setup
 
+Mingw Meson Build:
+https://github.com/AndreMikulec/plr/wiki/MINGW-Meson-Build
+
 .o object Files into a Static Library: 
 https://github.com/AndreMikulec/plr/wiki/.o-object-Files-into-a-Static-Library
 
