@@ -1,6 +1,9 @@
 
 ### Slightly organized
 
+Paths and Symlinks:
+https://github.com/AndreMikulec/plr/wiki/More-YR-2029--%E2%80%90-Paths-and-Symlinks
+
 Cygwin Manual Setup: 
 https://github.com/AndreMikulec/plr/wiki/Cygwin-Manual-Setup
 
