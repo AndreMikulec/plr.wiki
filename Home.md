@@ -1,6 +1,9 @@
 
 ### Slightly organized
 
+Cygwin Manual Setup: 
+https://github.com/AndreMikulec/plr/wiki/Cygwin-Manual-Setup
+
 .o object Files into a Static Library: 
 https://github.com/AndreMikulec/plr/wiki/.o-object-Files-into-a-Static-Library
 
