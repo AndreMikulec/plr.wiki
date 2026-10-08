@@ -10,8 +10,8 @@ https://github.com/AndreMikulec/plr/wiki/WIN32-vs-_MSC_VER-vs-__MINGW32__-vs-__C
 POSIX, Bash, and Polymorphism
 https://github.com/AndreMikulec/plr/wiki/POSIX,-Bash,-and-Polymorphism
 
-Redo Building PLR on ANY Class:
-https://github.com/AndreMikulec/plr/wiki/Redo-Building-PLR-on-ANY--Class
+Redo Building PLR on ANY Class (install_function_*)
+https://github.com/AndreMikulec/plr/wiki/Redo-Building-PLR-on-ANY--Class-(install_function_*)
 
 Cygwin Manual Setup: 
 https://github.com/AndreMikulec/plr/wiki/Cygwin-Manual-Setup
