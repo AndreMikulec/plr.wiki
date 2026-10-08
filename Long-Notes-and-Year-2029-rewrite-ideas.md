@@ -7,6 +7,9 @@ https://github.com/AndreMikulec/plr/wiki/More-YR-2029--%E2%80%90-Paths-and-Symli
 WIN32 vs _MSC_VER vs __MINGW32__ vs __CYGWIN__:
 https://github.com/AndreMikulec/plr/wiki/WIN32-vs-_MSC_VER-vs-__MINGW32__-vs-__CYGWIN__
 
+POSIX, Bash, and Polymorphism
+https://github.com/AndreMikulec/plr/wiki/POSIX,-Bash,-and-Polymorphism
+
 Redo Building PLR on ANY Class:
 https://github.com/AndreMikulec/plr/wiki/Redo-Building-PLR-on-ANY--Class
 
