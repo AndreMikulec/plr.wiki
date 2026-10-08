@@ -1,4 +1,4 @@
-## literalMembership: `nominal` xor `ordinal` (sometimes `know in advance` vs 'not-known in advance`)
+## literalMembership: `nominal` xor `ordinal` (sometimes `known in advance` vs 'not-known in advance`)
 
 HINT `literalMembership is an Array` (SEE BASH CODE BELOW)
 ```
