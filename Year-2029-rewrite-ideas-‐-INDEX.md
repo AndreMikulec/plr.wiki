@@ -13,15 +13,6 @@ https://github.com/AndreMikulec/plr/wiki/POSIX,-Bash,-and-Polymorphism
 Redo Building PLR on ANY Class (install_function_*)
 https://github.com/AndreMikulec/plr/wiki/Redo-Building-PLR-on-ANY--Class-(install_function_*)
 
-Cygwin Manual Setup: 
-https://github.com/AndreMikulec/plr/wiki/Cygwin-Manual-Setup
-
-Mingw Manual Setup:
-https://github.com/AndreMikulec/plr/wiki/Mingw-Manual-Setup
-
-Mingw Meson Build:
-https://github.com/AndreMikulec/plr/wiki/MINGW-Meson-Build
-
 .o object Files into a Static Library: 
 https://github.com/AndreMikulec/plr/wiki/.o-object-Files-into-a-Static-Library
 
