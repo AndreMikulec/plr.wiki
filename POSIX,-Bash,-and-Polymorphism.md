@@ -36,12 +36,12 @@ ordinal: `18 19 20 4.6.0 4.6.1`
 
 buildProfileMembership: Build
 buildProfile: CygwinBuild
-
+```
 if [ "${buildProfile}" == "CygwinBuild" ]
 then
   export PreServiceStartStop="true"
 fi
-
+```
 AI query: `fake Polymorphism in non object oriented programming languages ?`
 RE-GENERALIZE
 
